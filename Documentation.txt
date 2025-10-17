@@ -1,0 +1,4 @@
+ using Drone to monitor deforestation
+ using Satelite to track forest health
+ using AI to predict  forest fire risk.
+ using mobile app for community forest reporting.
